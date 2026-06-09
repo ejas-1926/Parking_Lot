@@ -5,8 +5,11 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace ParkingLot.Enums
-{
-    internal enum VehicleSize
+{  public enum VechicleType
+    {
+        Car, Bus, MotorCycle
+    }
+    public enum VehicleSize
     {
         Small, Medium, Large
     }
