@@ -8,7 +8,9 @@ namespace ParkingLot.Models
 {
     internal class FloorModel
     {
-        List<ParkingLotModel> ParkingLots;
+        List<ParkingLotModel> MediumSpot;
+        List<ParkingLotModel> SmallSpot;
+        List<ParkingLotModel> LargeSpot;
         int FloorNumber { get; set; }
     }
 }
